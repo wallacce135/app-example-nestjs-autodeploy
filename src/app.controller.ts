@@ -14,6 +14,13 @@ export class AppController {
     };
   }
 
+  @Get('/new-info')
+  getNewInfo() {
+    return {
+      status: 'notOk',
+    };
+  }
+
   @Get('health')
   getHealth() {
     return { status: 'ok' };
